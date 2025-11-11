@@ -1,0 +1,8 @@
+.newexpense{
+    width: 60%;
+    height: 300px;
+    margin: 40px auto;
+    padding: 20px 20px;
+    background: #bfcdd8;
+    border-radius: 10px;
+}
